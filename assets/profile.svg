@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220">
+  <title>Rafael Vargas · Software Engineer</title>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#102746"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#8bbaff" opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="220" rx="18" fill="url(#sky)"/>
+  <rect x="480" width="480" height="220" rx="18" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="48" y="105" font-size="58" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Rafael Vargas</text>
+    <text x="51" y="153" font-size="26" fill="#89caff">Software Engineer</text>
+  </g>
+  <g fill="none" stroke="#58a6ff" stroke-width="2">
+    <path d="M540 108H900 M612 108L684 36H804L876 108 804 180H684L612 108 M684 36L756 108 684 180" opacity=".65"/>
+    <g fill="#102340">
+      <circle cx="612" cy="108" r="9"/>
+      <circle cx="684" cy="36" r="8"/>
+      <circle cx="684" cy="180" r="8"/>
+      <circle cx="804" cy="36" r="8"/>
+      <circle cx="804" cy="180" r="8"/>
+      <circle cx="876" cy="108" r="9"/>
+    </g>
+    <circle cx="756" cy="108" r="24" stroke="#56e1ef" opacity=".35"/>
+    <circle cx="756" cy="108" r="12" stroke="#56e1ef" fill="#56e1ef"/>
+  </g>
+</svg>
