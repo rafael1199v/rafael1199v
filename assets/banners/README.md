@@ -10,6 +10,14 @@
 
 ![Parallel workflow with robot heads](robots.svg)
 
+## 05C · Four-point sparkles
+
+![Four-point sparkles in parallel branches](sparkle.svg)
+
+## 05D · Orbital nodes
+
+![Orbital nodes in parallel branches](orbital.svg)
+
 ## 06 · Review loop
 
 An agent writes code, runs tests and uses the results to revise the next draft.
