@@ -7,7 +7,7 @@ I build APIs and event-driven services with **C# and .NET**. I also work on the 
 
 ## Selected work
 
-**Itersapiens**<br>
+**[Itersapiens](https://github.com/rafael1199v/housing-student-app)**<br>
 I'm applying domain-driven design to decide where one service ends and another begins. One question I'm exploring is how a service should handle the same event twice when a delivery is retried.
 
 **[Karate DB](https://github.com/rafael1199v/karate-db)**<br>
