@@ -11,13 +11,9 @@
     <circle cx="562" cy="110" r="6" fill="#fff"/>
     <circle cx="610" cy="110" r="5"/>
     <circle cx="836" cy="110" r="5"/>
-    <g stroke="#999">
-      <rect x="707" y="36" width="32" height="32" rx="10"/>
-      <rect x="707" y="152" width="32" height="32" rx="10"/>
-    </g>
-    <rect x="707" y="94" width="32" height="32" rx="10" fill="#fff"/>
-    <path d="M718 49v6m10-6v6M718 165v6m10-6v6"/>
-    <path stroke="#080808" d="M718 107v6m10-6v6"/>
+    <circle cx="723" cy="52" r="10" stroke="#aaa"/>
+    <circle cx="723" cy="110" r="10" fill="#fff"/>
+    <circle cx="723" cy="168" r="10" stroke="#aaa"/>
     <circle cx="884" cy="110" r="14"/>
     <path d="M878 110l4 4 8-8" fill="none"/>
   </g>

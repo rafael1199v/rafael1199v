@@ -2,11 +2,13 @@
 
 [Current profile banner](../profile.svg)
 
-## 05 · Parallel agents
+## 05A · Circular nodes
 
-A coordinator splits a task among three agents and merges their results.
+![Parallel workflow with circular nodes](parallel.svg)
 
-![05 · Parallel agents](parallel.svg)
+## 05B · Robot agents
+
+![Parallel workflow with robot heads](robots.svg)
 
 ## 06 · Review loop
 
