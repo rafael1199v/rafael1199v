@@ -8,13 +8,13 @@ I build APIs and event-driven services with **C# and .NET**. I also work on the 
 ## Selected work
 
 **[Itersapiens](https://github.com/rafael1199v/housing-student-app)**<br>
-What should happen if a landlord tries to approve an already confirmed booking? I only allow pending requests through. For those, I group the booking approval and the room availability update in one database transaction.
+Students can filter room listings, check locations on a map, and request a stay. Hosts can list available rooms and accept or decline booking requests.
 
 **[Karate DB](https://github.com/rafael1199v/karate-db)**<br>
-I test both the shape of the data and the values it contains. In Karate, I check the field types on every user row, then use a separate test to verify that a lookup by ID returns the expected email.
+A hands-on guide for developers learning to test PostgreSQL databases with Karate. The examples show how to check that queries return the expected records and field types.
 
 **[SushiApp](https://github.com/rafael1199v/SushiApp)**<br>
-What does a restaurant cart need to remember? I store only product IDs and quantities. When I calculate the total, I look up prices in the menu so the cart doesn’t need its own copy.
+Diners can browse a sushi menu by category, place an order, or reserve a table. Guests can book a table without creating an account.
 
 ## Tools I use
 
