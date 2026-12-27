@@ -8,13 +8,13 @@ I build APIs and event-driven services with **C# and .NET**. I also work on the 
 ## Selected work
 
 **[Itersapiens](https://github.com/rafael1199v/housing-student-app)**<br>
-I'm applying domain-driven design to decide where one service ends and another begins. One question I'm exploring is how a service should handle the same event twice when a delivery is retried.
+What should happen if a landlord tries to approve an already confirmed booking? I only allow pending requests through. For those, I group the booking approval and the room availability update in one database transaction.
 
 **[Karate DB](https://github.com/rafael1199v/karate-db)**<br>
-A Spring Boot example showing how to test a database with Karate, reuse connections through a pool, and switch configurations between environments.
+I test both the shape of the data and the values it contains. In Karate, I check the field types on every user row, then use a separate test to verify that a lookup by ID returns the expected email.
 
 **[SushiApp](https://github.com/rafael1199v/SushiApp)**<br>
-A restaurant management system with a vanilla JavaScript frontend and a Node.js backend.
+What does a restaurant cart need to remember? I store only product IDs and quantities. When I calculate the total, I look up prices in the menu so the cart doesn’t need its own copy.
 
 ## Tools I use
 
