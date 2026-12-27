@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220">
+  <title>Rafael Vargas · Software Engineer</title>
+  <desc>A terminal prompt starts a short sequence of autonomous development steps.</desc>
+  <rect width="960" height="220" rx="16" fill="#000"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="48" y="108" font-size="56" font-weight="650" letter-spacing="-2" fill="#fff">Rafael Vargas</text>
+    <text x="51" y="151" font-size="24" fill="#aaa">Software Engineer</text>
+  </g>
+  <g fill="#000" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="none" font-family="ui-monospace, monospace" font-size="19">
+      <text x="578" y="75" fill="#fff">&gt; implement feature</text>
+      <text x="610" y="115" fill="#aaa">plan → code → test</text>
+      <text x="610" y="155" fill="#fff">ready for review</text>
+      <rect x="805" y="138" width="10" height="20" fill="#eee"/>
+    </g>
+    <path stroke="#666" fill="none" d="M584 96v48q0 5 5 5h6m-11-40h11"/>
+  </g>
+</svg>

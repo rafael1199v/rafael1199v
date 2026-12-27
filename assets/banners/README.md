@@ -1,6 +1,33 @@
-# Banner options
+# Monochrome banners
 
-[Current banner](../profile.svg) · All four alternatives use the same title and dimensions.
+[Current profile banner](../profile.svg)
+
+## 05 · Parallel agents
+
+A coordinator splits a task among three agents and merges their results.
+
+![05 · Parallel agents](parallel.svg)
+
+## 06 · Review loop
+
+An agent writes code, runs tests and uses the results to revise the next draft.
+
+![06 · Review loop](review.svg)
+
+## 07 · Coding agent
+
+A terminal prompt starts a short sequence of autonomous development steps.
+
+![07 · Coding agent](terminal.svg)
+
+## 08 · Neural layers
+
+A sparse neural graph highlights a single path through the network.
+
+![08 · Neural layers](layers.svg)
+
+<details>
+<summary>Earlier color options</summary>
 
 ## 01 · Neural network
 
@@ -25,3 +52,5 @@ A tilted heatmap illustrates causal attention with a bright green diagonal.
 A white query point sits among nearby embeddings in the green cluster.
 
 ![04 · Vector search](retrieval.svg)
+
+</details>
