@@ -11,17 +11,17 @@
     <circle cx="562" cy="110" r="6" fill="#fff"/>
     <circle cx="610" cy="110" r="5"/>
     <circle cx="836" cy="110" r="5"/>
-    <g transform="translate(723 52)" stroke="#aaa">
+    <g transform="translate(723 52) scale(0.75)" stroke="#aaa">
       <circle r="15" stroke-width="1.5"/>
       <circle r="5" fill="#aaa"/>
       <circle transform="rotate(-42)" cx="15" r="4" fill="#aaa" stroke="#080808"/>
     </g>
-    <g transform="translate(723 110)" stroke="#fff">
+    <g transform="translate(723 110) scale(0.75)" stroke="#fff">
       <circle r="15" stroke-width="1.5"/>
       <circle r="5" fill="#fff"/>
       <circle transform="rotate(42)" cx="15" r="4" fill="#fff" stroke="#080808"/>
     </g>
-    <g transform="translate(723 168)" stroke="#aaa">
+    <g transform="translate(723 168) scale(0.75)" stroke="#aaa">
       <circle r="15" stroke-width="1.5"/>
       <circle r="5" fill="#aaa"/>
       <circle transform="rotate(138)" cx="15" r="4" fill="#aaa" stroke="#080808"/>
