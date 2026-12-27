@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220">
+  <title>Rafael Vargas · Software Engineer</title>
+  <desc>A tilted heatmap illustrates causal attention with a bright green diagonal.</desc>
+  <defs>
+    <radialGradient id="light" cx="77%" cy="50%" r="76%">
+      <stop stop-color="#09182c"/><stop offset="1" stop-color="#030609"/>
+    </radialGradient>
+    <linearGradient id="flow">
+      <stop stop-color="#479cff"/><stop offset="1" stop-color="#52ffab"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="220" rx="18" fill="url(#light)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="46" y="107" font-size="58" font-weight="700" letter-spacing="-2" fill="#f4faff">Rafael Vargas</text>
+    <text x="50" y="153" font-size="26" fill="#52ffab">Software Engineer</text>
+  </g>
+  <g>
+    <path d="M735 22l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M717 31l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 40l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 49l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M663 58l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M645 67l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M627 76l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M609 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M591 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M573 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M753 31l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M735 40l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.08"/>
+    <path d="M717 49l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 58l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 67l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M663 76l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M645 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M627 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M609 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M591 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M771 40l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M753 49l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M735 58l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.16"/>
+    <path d="M717 67l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 76l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M663 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M645 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M627 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M609 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M789 49l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M771 58l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M753 67l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M735 76l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.08"/>
+    <path d="M717 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M663 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M645 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M627 130l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M807 58l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M789 67l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M771 76l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M753 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M735 94l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.69"/>
+    <path d="M717 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M663 130l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M645 139l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M825 67l14 7-14 7-14-7Z" fill="#479cff" opacity="0.43"/>
+    <path d="M807 76l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M789 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M771 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M753 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M735 112l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.16"/>
+    <path d="M717 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 130l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 139l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M663 148l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M843 76l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M825 85l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M807 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M789 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M771 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M753 121l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M735 130l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M717 139l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 148l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M681 157l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M861 85l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M843 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M825 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.43"/>
+    <path d="M807 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M789 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.43"/>
+    <path d="M771 130l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M753 139l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M735 148l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.08"/>
+    <path d="M717 157l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M699 166l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M879 94l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M861 103l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M843 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.43"/>
+    <path d="M825 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M807 130l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M789 139l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M771 148l14 7-14 7-14-7Z" fill="#479cff" opacity="0.16"/>
+    <path d="M753 157l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M735 166l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.08"/>
+    <path d="M717 175l14 7-14 7-14-7Z" fill="#479cff" opacity="0.045"/>
+    <path d="M897 103l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M879 112l14 7-14 7-14-7Z" fill="#479cff" opacity="0.43"/>
+    <path d="M861 121l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M843 130l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M825 139l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M807 148l14 7-14 7-14-7Z" fill="#479cff" opacity="0.69"/>
+    <path d="M789 157l14 7-14 7-14-7Z" fill="#479cff" opacity="0.24"/>
+    <path d="M771 166l14 7-14 7-14-7Z" fill="#479cff" opacity="0.08"/>
+    <path d="M753 175l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.95"/>
+    <path d="M735 184l14 7-14 7-14-7Z" fill="#52ffab" opacity="0.43"/>
+  </g>
+</svg>
