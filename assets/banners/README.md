@@ -1,6 +1,6 @@
 # Monochrome banners
 
-[Current profile banner](../profile.svg)
+[Current profile banner](orbital.svg) · [Original banner](../profile.svg)
 
 ## 05A · Circular nodes
 

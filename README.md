@@ -1,4 +1,4 @@
-![Rafael Vargas · Software Engineer](./assets/profile.svg)
+![Rafael Vargas · Software Engineer](./assets/banners/orbital.svg)
 
 **Based in Bolivia · Open to remote work worldwide**<br>
 [LinkedIn](https://www.linkedin.com/in/rafael-andres-vargas/) · [Email](mailto:rafaelandresvargasm@gmail.com)
