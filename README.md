@@ -8,13 +8,13 @@ I build APIs and event-driven services with **C# and .NET**. I also work on the 
 ## Selected work
 
 **[Itersapiens](https://github.com/rafael1199v/housing-student-app)**<br>
-Students can filter room listings, check locations on a map, and request a stay. Hosts can list available rooms and accept or decline booking requests.
+Itersapiens helps students in Latin America find housing within easy reach of campus. Students can compare room locations on a map and request a stay directly from the host who listed the room.
 
 **[Karate DB](https://github.com/rafael1199v/karate-db)**<br>
-A hands-on guide for developers learning to test PostgreSQL databases with Karate. The examples show how to check that queries return the expected records and field types.
+Karate DB gives developers a starting point for testing PostgreSQL databases without having to build a test setup from scratch. They can adapt the examples to catch missing records or unexpected data types in their own applications.
 
 **[SushiApp](https://github.com/rafael1199v/SushiApp)**<br>
-Diners can browse a sushi menu by category, place an order, or reserve a table. Guests can book a table without creating an account.
+SushiApp gives a sushi restaurant one place to take online orders and table reservations. Customers can plan a visit without calling the restaurant or creating an account.
 
 ## Tools I use
 
